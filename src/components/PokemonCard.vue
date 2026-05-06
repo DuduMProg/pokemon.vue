@@ -35,6 +35,8 @@ const typeColors = {
   dragon: "#3F51B5"
 }
 
+
+
 import { computed } from 'vue'
 
 const color = computed(() => {
@@ -43,6 +45,8 @@ const color = computed(() => {
     : "#333"
 })
 
+
+//abrir em outra pag
 function goToDetails() {
   window.open(`/pokemon/${props.pokemon.id}`, '_blank')
 }
